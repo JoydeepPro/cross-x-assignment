@@ -1,0 +1,12 @@
+export { BoardDashboard } from "./components/board-dashboard";
+export { BoardDetailView } from "./components/board-detail-view";
+export { BoardKanbanBoard } from "./components/board-kanban-board";
+export { BoardKanbanColumn } from "./components/board-kanban-column";
+export { BoardAddTaskForm } from "./components/board-add-task-form";
+export { BoardCard } from "./components/board-card";
+export { BoardGrid } from "./components/board-grid";
+export { BoardsEmptyState } from "./components/boards-empty-state";
+export { BoardsErrorState } from "./components/boards-error-state";
+export { BoardsSkeleton } from "./components/boards-skeleton";
+export { BoardDetailSkeleton } from "./components/board-detail-skeleton";
+export type { Board, CreateBoardInput, UpdateBoardInput } from "./types/board.types";

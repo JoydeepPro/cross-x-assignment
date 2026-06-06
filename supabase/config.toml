@@ -1,0 +1,12 @@
+[project]
+id = "yzeaoztoyyujwhflpmut"
+
+[api]
+enabled = true
+
+[db]
+major_version = 15
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
